@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Web de Inteligência Artificial</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>Dashboard de Inteligência Artificial</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#conceitos">Conceitos</a></li>
+          <li><a href="#chatbot">Chatbot</a></li>
+          <li><a href="#analise">Análise de Texto</a></li>
+          <li><a href="#graficos">Gráficos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Home -->
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Inteligência Artificial no Seu Dia a Dia</h2>
+        <p>Explore como a IA está transformando o mundo e aprenda seus conceitos fundamentais.</p>
+        <button class="btn btn-primary" onclick="scrollToSection('conceitos')">Explorar IA</button>
+      </div>
+    </section>
+
+    <!-- Seção Conceitos -->
+    <section id="conceitos" class="conceitos">
+      <div class="container">
+        <h2>Conceitos Fundamentais de IA</h2>
+        <div class="cards-grid">
+          <!-- Card 1: Machine Learning -->
+          <div class="card">
+            <h3>🧠 Machine Learning</h3>
+            <p>Algoritmos que aprendem padrões a partir dos dados.</p>
+            <div class="card-details">
+              <strong>Aplicações:</strong>
+              <ul>
+                <li>Recomendações de filmes</li>
+                <li>Detecção de fraudes</li>
+                <li>Diagnósticos médicos</li>
+                <li>Carros autônomos</li>
+              </ul>
+            </div>
+          </div>
+
+<!--card 2: chetbots-->
+<div class="card">
+<h3>💬chatbots</h3>
+<p>assistentes virtuais que conversam com usuarios</p>
+<div class="details"></div>
+<strong>beneficios</strong>
+<ul>
+  <li>atendimento</li>
+<li>respostas instâneas</li>
+<li>redução de custos</li>
+<li>Experiência personalizada</li>
+</ul>
+</div>
+<!--card3:reconhecimento de imagens-->
+<div cless="cerd">
+<h3>👁 reconhecimento de imagens</h3>
+<p>ia que identifica objetos, faces e padrões de imagens</p>
+<div class="details"></div>
+<strong>usos</strong>
+<ul>
+  <li>reconhecimento facial 24/7</li>
+ <li>diagnóstico de doenças</li>
+ <li>segurança e vigilãncia</li>
+<li>redes sociais</li>
+</ul>
+</div>
+<!--card 4:processmento de linguagem-->
+<div class="card">
+  <h3>processmento de linguagem</h3>
+  <p>la que compreende e gera texto humano.</p>
+  <div class="details">
+    <stong>usus</stong>
+    <ul>
+      <li>Tradução Automática</li>
+      <li>analise de setimentos</li>
+      <li>resumo de texto</li>
+      <li>assistente de voz</li>
+    </ul>
+  </div>
+</div>
+</div>
+</div>
+</section>
+<!--seção chatbot-->
+<section id="chatbot"class="chatbot"></section>
+<div clss="container">
+<h2>simulador de chatbot</h2>
+<div class="chatbot-container">
+  <div class="chat-box">
+    <div id="chatmessages"class="chat-messages"a>
+      <diV class="massage bot-massage">
+        <p>olá sou um Assistente de ia. como posso ajuda-lo?</p>
+      </diV>
+    </div>
+  </div>
+<div class="chat-input-area">
+  <input type="text"id="chatlnput"placeholder="digite sua mensagem..."onkeypress="enviarMensagemchat(event)">
+  <button class="btn btn-primary"onclick="envirmensagemchat()">enviar</button>
+</div>
+</div>
+</div>
+
